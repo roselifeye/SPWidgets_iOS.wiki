@@ -2,7 +2,7 @@
 
 * [NSDate Addition](NSDateAddition)
 
-* NSString Addition
+* [NSString Addition](NSStringAdditions)
 
 * UIImage Addition
 
