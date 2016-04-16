@@ -1,5 +1,5 @@
 # This is the Wiki of SPWidgets_iOS.
 
-## SPAdditions
+* [SPAdditions](SPAdditions)
 
-## SPGameStick
+* SPGameStick
