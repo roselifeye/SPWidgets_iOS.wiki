@@ -1,9 +1,9 @@
 # This is the category of SPAdditions.
 
-## NSDate Addition
+* [NSDate Addition](NSDateAddition)
 
-## NSString Addition
+* NSString Addition
 
-## UIImage Addition
+* UIImage Addition
 
-## UIView Addition
+* UIView Addition
