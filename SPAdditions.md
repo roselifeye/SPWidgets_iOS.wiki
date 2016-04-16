@@ -4,6 +4,6 @@
 
 * [NSString Addition](NSStringAdditions)
 
-* UIImage Addition
+* [UIImage Addition](UIImageAdditions)
 
 * UIView Addition
