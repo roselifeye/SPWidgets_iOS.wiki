@@ -6,4 +6,4 @@
 
 * [UIImage Addition](UIImageAdditions)
 
-* UIView Addition
+* [UIView Addition](UIViewAdditions)
