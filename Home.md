@@ -1,5 +1,6 @@
 # This is the Wiki of SPWidgets_iOS.
 
-* [SPAdditions](SPAdditions)
+* [SPAdditions](SPAdditions) <br/>
+SPAdditions comes from another [Git](https://github.com/roselifeye/SPAdditions.git).
 
 * SPGameStick
