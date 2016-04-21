@@ -8,3 +8,4 @@ SPAdditions comes from another [Git](https://github.com/roselifeye/SPAdditions.g
 * SPCircleMenu <br/>
 
 * [SPBasicMath](SPBasicMath) <br/>
+SPBasicMath comes from another [Git](https://github.com/roselifeye/SPAlogrithmFramework.git).
