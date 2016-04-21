@@ -4,3 +4,4 @@
 ** [NSString Addition](NSStringAdditions) <br/>
 ** [UIImage Addition](UIImageAdditions) <br/>
 ** [UIView Addition](UIViewAdditions) <br/>
+* [SPBasicMath](SPBasicMath) <br/>
