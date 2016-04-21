@@ -1,3 +1,4 @@
+# UIImage Additions
 ```objc
 //  Blur the Image with desired percentage
 - (UIImage *)blurryWithBlurLevel:(CGFloat)blur;
