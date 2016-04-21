@@ -4,3 +4,5 @@
 SPAdditions comes from another [Git](https://github.com/roselifeye/SPAdditions.git).
 
 * SPGameStick
+
+* SPCircleMenu <br/>
