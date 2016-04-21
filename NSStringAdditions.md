@@ -1,4 +1,4 @@
-NSString Addition
+# NSString Additions
 ```objc
 //  Get the document path.
 + (NSString *)getDocumentDirectory;
