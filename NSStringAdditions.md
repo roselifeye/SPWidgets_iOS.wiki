@@ -1,3 +1,4 @@
+NSString Addition
 ```objc
 //  Get the document path.
 + (NSString *)getDocumentDirectory;
