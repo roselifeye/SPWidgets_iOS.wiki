@@ -1,6 +1,6 @@
 # This is the category of SPAdditions.
 
-* [NSDate Addition](NSDateAddition)
+* [NSDate Addition](NSDateAdditions)
 
 * [NSString Addition](NSStringAdditions)
 
