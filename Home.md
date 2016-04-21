@@ -6,3 +6,5 @@ SPAdditions comes from another [Git](https://github.com/roselifeye/SPAdditions.g
 * SPGameStick
 
 * SPCircleMenu <br/>
+
+* [SPBasicMath](SPBasicMath) <br/>
