@@ -1,4 +1,4 @@
-# NSDate Addition
+# NSDate Additions
 ```objc
 //  Get the date today.
 + (NSDate *)beginToday;
