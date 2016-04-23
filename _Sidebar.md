@@ -5,5 +5,5 @@
 ** [UIImage Addition](UIImageAdditions) <br/>
 ** [UIView Addition](UIViewAdditions) <br/>
 * [SPBasicMath](SPBasicMath) <br/>
-* CustomNavigationBarItem <br/>
+* [CustomNavigationBarItem](UINavigationItemCustomItem) <br/>
 * [SPBaseViewController](SPBaseViewController) <br/>
