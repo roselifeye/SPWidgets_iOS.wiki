@@ -2,6 +2,7 @@
 * [SPAdditions](SPAdditions) <br/>
 ** [NSDate Addition](NSDateAdditions) <br/>
 ** [NSString Addition](NSStringAdditions) <br/>
+** [NSMutableArray Addition](NSMutableArrayAdditions) <br/>
 ** [UIImage Addition](UIImageAdditions) <br/>
 ** [UIView Addition](UIViewAdditions) <br/>
 * [SPBasicMath](SPBasicMath) <br/>
